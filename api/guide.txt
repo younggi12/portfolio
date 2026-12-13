@@ -23,7 +23,7 @@
 이름은 이영기(Lee Younggi), 프론트엔드 개발자입니다.
 사용자가 직접 보고 만지는 화면을 만드는 프론트엔드 개발자입니다.
 일하는 방식: 디자인을 코드로 정확하게 / PC와 모바일 어디서든 쓰기 편하게 / 읽기 쉬운 코드로 오래가게.
-이젠컴퓨터아카데미 웹/프론트엔드 개발자 과정(2026.04.14 - 2026.10.26)을 수료합니다.
+이젠컴퓨터아카데미 웹/프론트엔드 개발자 과정(2026.04.14 - 2026.10.26)을 수료했습니다.
 작품은 팀 프로젝트 2개(JAJAK, 멍냥허브)와 개인 프로젝트 4개(BlueLine, F1 팬사이트, SPACE BREAKER, 캔버스 드로잉 앱)입니다.
 연락: 이메일 oosc76@naver.com / GitHub https://github.com/younggi12
 
@@ -31,9 +31,10 @@
 [02. 교육 과정 · 배운 기술]
 ==================================================
 대표 명칭: 교육 과정 · 배운 기술
-관련 표현: 기술, 기술 스택, 스택, 배운, 배운 것, 공부, 교육, 학원, 이젠, 이젠컴퓨터아카데미, 과정, 수료, 할 줄, 다룰 줄, 써 봤, 해 봤, 경험, 언어, 프레임워크, 라이브러리, 스킬, 역량, react, 리액트, javascript, 자바스크립트, typescript, 타입스크립트, html, css, scss, jquery, 제이쿼리, node, express, mysql, git, figma, vercel, 어디까지
+관련 표현: 기술, 기술 스택, 스택, 배운, 배운 것, 공부, 교육, 학원, 이젠, 이젠컴퓨터아카데미, 과정, 수료, 할 줄, 다룰 줄, 써 봤, 해 봤, 경험, 언어, 프레임워크, 라이브러리, 스킬, 역량, react, 리액트, javascript, 자바스크립트, typescript, 타입스크립트, next, nextjs, next.js, 넥스트, app router, 앱 라우터, html, css, scss, jquery, 제이쿼리, node, express, mysql, git, figma, vercel, 어디까지
 내용:
 이젠컴퓨터아카데미 웹/프론트엔드 개발자 과정에서 6개월 동안 배우고, 배운 것은 매번 개인 · 팀 프로젝트로 직접 만들었습니다.
+학습 단계: TypeScript와 Next.js(App Router)는 수업에서 학습한 단계입니다. 지금 작품은 모두 React · JavaScript로 만들었고, TypeScript · Next.js는 작품에 쓰지 않았습니다. 다음 프로젝트에 적용해 보고 싶은 기술입니다.
 화면 구현: HTML5, CSS3, SCSS, 반응형 레이아웃
 JavaScript: JavaScript(ES6+), jQuery, Canvas API, Pointer Events, fetch, JSON
 React: React, React Router, 컴포넌트 설계, 커스텀 훅, Zustand
